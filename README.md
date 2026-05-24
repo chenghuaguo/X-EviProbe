@@ -1,6 +1,6 @@
 # X-EviProbe: Post-hoc Parameter-free Evidential Uncertainty Quantification for Frozen Graph Neural Networks
 
-This repository contains the official implementation and experiments for the paper:
+This repository contains the official implementation for the paper:
 
 **X-EviProbe: Post-hoc Parameter-free Evidential Uncertainty Quantification for Frozen Graph Neural Networks**  
 Chenghua Guo, Sihong Xie, Xi Zhang  
